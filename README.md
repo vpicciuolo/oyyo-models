@@ -30,9 +30,13 @@ This repository documents the **15 local text-model candidates currently listed 
 | Larger analytical workloads | Pro 3.0, Team 3.0, Focus Mini 2.0 | Structured source material and acceptance criteria |
 | Markets and trading research | [OYYO-SIGNAL-TINY-ALL S1–S4](model-cards/oyyo-signals-tiny-all.md) | Instrument, horizon, timestamped sources and the required research workflow |
 | Meetings and notes | [NotzUp Tiny ALL S1–S4](model-cards/oyyo-notzup-tiny-all.md) + a qualified local text model | A short recording/transcript, then the desired notes or language |
-| Optional connected assistance | [Prime S3 0.13](model-cards/oyyo-prime-s3-0.13.md) | An enabled connected account and task-relevant context |
+| Optional connected assistance | [Connected capabilities](docs/CAPABILITIES.md) | An authorized account and access to the relevant tools |
 
 These are starting points based on catalog capabilities, **not ranked benchmark winners**. Use device qualification and representative tasks to choose. Leaving OYYO on Auto avoids requiring an everyday user to select a model for each request.
+
+### Choosing a capability
+
+The right choice depends on the task, the information involved and the resources available. A team may need help with writing, research, visual work or speech. Availability varies by product edition, account access and the tools enabled for the workspace.
 
 ## Local text lineup
 
@@ -62,7 +66,7 @@ RAM figures are estimates for system RAM. Download sizes use decimal GB. GPU mem
 | --- | --- | --- |
 | **OYYO-SIGNAL-TINY-ALL 2026.11.1 · S1–S4** | Local market intelligence | Android 0.8.0 Ask OYYO chat, explanations and reviewable analysis, paper-plan and alert proposals. The device selects and verifies its OYYO package; no external model API is used for inference. |
 | **OYYO-NotzUP-Tiny ALL S1–S4** | Local speech-to-text | Optional 77.7 MB speech pack, compatible speech engine and speech qualification. S1–S4 are device performance tiers using the same weights. Windows beta capture/import is limited to 115 seconds. |
-| **OYYO Prime S3 0.13 · Connected model** | Connected account | Optional account-backed assistance; not an offline weight download. Connection, account access and applicable service limits are required. |
+| **Connected assistance** | Connected account | Availability depends on account access and the services enabled for the workspace. |
 | **Images, video and vision** | Tool-dependent | Text models can prepare briefs, prompts and storyboards. This Windows catalog does not ship a qualified local image/video generation or vision model. Connected generation requires a separately available tool. |
 | **PDF, Word and PowerPoint** | Document tools | Artifact creation is a runtime/tool capability, not a separate text-model family. Review exports before distribution. |
 
