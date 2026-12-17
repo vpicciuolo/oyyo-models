@@ -16,6 +16,10 @@
 | Recurring work and social activity | Draft tasks and recommended next actions | A real scheduler, connector, account authorisation and execution receipts; suggested actions are not completed actions |
 | Trading research conversation | Plain-language explanation and typed analysis, paper-plan or alert proposal | OYYO-SIGNAL-TINY-ALL in OYYO Signals; customer confirmation, deterministic validation, timestamped market inputs and appropriate risk controls |
 
+## Workspace capabilities
+
+People can ask questions, develop ideas, work with documents and refine visual material. With the appropriate tools, they can also consult sources, listen to a response or create an image from a reference. Organizations can consider data sensitivity and available resources when choosing which capabilities to offer.
+
 ## Company coverage
 
 Departments are served by role instructions, profiles, templates and tools rather than a new weight file for each job. The current role directory covers broad business work, but no finite catalog proves complete expertise in every company function or profession. Start with the desired outcome and appropriate source facts, then select specialists if needed.
